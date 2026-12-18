@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.9.0.20261217"
+  version: "2.9.0.20261218"
 
 package:
   name: types-python-dateutil
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-python-dateutil/types_python_dateutil-${{ version }}.tar.gz
-  sha256: 43618d75843c6ef0fc49ff4456bcedec448f1ff8057bbf014faa5a39f965e5dd
+  sha256: 3fb5733ef1a632cbd01c478d7e73c545acc5e4734a877525c7c7f6178e28c6e9
 
 build:
   number: 0
